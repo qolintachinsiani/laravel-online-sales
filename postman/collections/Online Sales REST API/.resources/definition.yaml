@@ -1,0 +1,6 @@
+$kind: collection
+variables:
+  base_url: http://127.0.0.1:8000/api/v1
+  customer_token: ""
+  admin_token: ""
+  order_id: ""
