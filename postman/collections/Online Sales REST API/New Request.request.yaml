@@ -1,0 +1,9 @@
+$kind: http-request
+url: '{{base_url}}/products?ready=1&sort=price_asc'
+method: GET
+order: 1000
+queryParams:
+  - key: ready
+    value: '1'
+  - key: sort
+    value: price_asc
