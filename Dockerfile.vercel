@@ -11,7 +11,7 @@ RUN composer install \
 FROM node:22-bookworm AS assets
 WORKDIR /app
 COPY package.json package-lock.json* ./
-RUN npm ci
+RUN npm install
 COPY . .
 RUN npm run build
 
@@ -39,4 +39,5 @@ RUN mkdir -p \
 ENV APP_ENV=production
 ENV APP_DEBUG=false
 
+CMD ["frankenphp", "run", "--config", "/etc/caddy/Caddyfile"]
 CMD ["frankenphp", "run", "--config", "/etc/caddy/Caddyfile"]
